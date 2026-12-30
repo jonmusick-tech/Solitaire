@@ -1,0 +1,11 @@
+{
+  "name": "solitaire-free",
+  "private": true,
+  "description": "Playwright checks for the single-file Klondike game in index.html",
+  "scripts": {
+    "test": "node test/e2e.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.1"
+  }
+}
